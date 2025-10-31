@@ -1,0 +1,159 @@
+/* Reset and font */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Background */
+body {
+  background-color: #f4f4f4;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#userAvatar {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  width: 320px;
+  min-height: 200px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.1);
+}
+
+#userAvatar > button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  font-size: 24px;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#userAvatar > button:hover {
+  background-color: #0056b3;
+}
+
+#userInfo {
+  position: relative;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 10px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+#userInfo span {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  font-size: 20px;
+  cursor: pointer;
+  color: #888;
+}
+
+#userInfo span:hover {
+  color: #000;
+}
+
+#userInfo .content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#userInfo input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+#userInfo input:focus {
+  border-color: #007bff;
+}
+
+
+#userInfo .cancel,
+#userInfo .confirm {
+  border: none;
+  padding: 8px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+#userInfo .cancel {
+  background-color: #ccc;
+  color: #333;
+}
+
+#userInfo .cancel:hover {
+  background-color: #aaa;
+}
+
+#userInfo .confirm {
+  background-color: #007bff;
+  color: white;
+}
+
+#userInfo .confirm:hover {
+  background-color: #0056b3;
+}
+
+#avatars {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+#avatars p {
+  position: relative;
+  width: 50px;
+  height: 50px;
+  background-color: #e9ecef;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  color: #007bff;
+  font-size: 18px;
+}
+
+#avatars p:hover {
+  background-color: #d6d8db;
+}
+
+/* Cross (×) on each avatar */
+#avatars span:last-child {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  font-size: 14px;
+  color: white;
+  background: red;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+.sureBox{
+  width: 100%;
+  background-color:black;
+  color: white;
+}
